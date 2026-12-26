@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Peak Fitness confidential files
+credentials.json
+PyWhatKit_DB.txt
+.env
+*.log
+private_data/
